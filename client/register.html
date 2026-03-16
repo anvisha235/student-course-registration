@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Student Registration</h1>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <form id="registerForm">
+        <input type="text" id="name" placeholder="Enter your name" required />
+        <input type="text" id="studentId" placeholder="Enter student ID" required />
+        <input type="email" id="email" placeholder="Enter email" required />
+        <input type="password" id="password" placeholder="Enter password" required />
+        <button type="submit">Register</button>
+      </form>
+      <p class="message" id="message"></p>
+      <div class="nav-links">
+        <a href="login.html">Already have an account? Login</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/register.js"></script>
+</body>
+</html>

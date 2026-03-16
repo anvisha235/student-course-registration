@@ -1,0 +1,20 @@
+[
+  {
+    "courseCode": "CS101",
+    "courseName": "Introduction to Programming",
+    "instructor": "Dr. Sharma",
+    "credits": 4
+  },
+  {
+    "courseCode": "CS102",
+    "courseName": "Data Structures",
+    "instructor": "Prof. Mehta",
+    "credits": 3
+  },
+  {
+    "courseCode": "CS103",
+    "courseName": "Database Management Systems",
+    "instructor": "Dr. Patel",
+    "credits": 4
+  }
+]
